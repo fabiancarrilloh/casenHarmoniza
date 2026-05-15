@@ -4,8 +4,6 @@ R scripts for harmonizing selected CASEN variables across the 2017, 2022, and 20
 
 Produces one person-level dataset with 19 harmonized variables covering identifiers, geography, demographics, survey weights/design variables, basic education, basic labor-force status, and income-poverty status.
 
-Not included: raw CASEN files, multidimensional poverty, or commune/province companion files.
-
 ## Install packages
 
 ```r
