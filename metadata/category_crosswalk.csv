@@ -1,0 +1,100 @@
+harmonized_variable,year,raw_value,raw_label,harmonized_value,harmonized_label
+sex,2017,1,Hombre,1,Hombre
+sex,2017,2,Mujer,2,Mujer
+sex,2022,1,1. Hombre,1,Hombre
+sex,2022,2,2. Mujer,2,Mujer
+sex,2024,1,Hombre,1,Hombre
+sex,2024,2,Mujer,2,Mujer
+area,2017,1,Urbano,1,Urbano
+area,2017,2,Rural,2,Rural
+area,2022,1,Urbano,1,Urbano
+area,2022,2,Rural,2,Rural
+area,2024,1,Urbano,1,Urbano
+area,2024,2,Rural,2,Rural
+region,2017,1,Región de Tarapacá,1,Región de Tarapacá
+region,2017,2,Región de Antofagasta,2,Región de Antofagasta
+region,2017,3,Región de Atacama,3,Región de Atacama
+region,2017,4,Región de Coquimbo,4,Región de Coquimbo
+region,2017,5,Región de Valparaíso,5,Región de Valparaíso
+region,2017,6,Región del Libertador Gral. Bernardo O’Higgins,6,Región del Libertador Gral. Bernardo O’Higgins
+region,2017,7,Región del Maule,7,Región del Maule
+region,2017,8,Región del Biobío,8,Región del Biobío
+region,2017,9,Región de La Araucanía,9,Región de La Araucanía
+region,2017,10,Región de Los Lagos,10,Región de Los Lagos
+region,2017,11,Región de Aysén del Gral. Carlos Ibáñez del Campo,11,Región de Aysén del Gral. Carlos Ibáñez del Campo
+region,2017,12,Región de Magallanes y de la Antártica Chilena,12,Región de Magallanes y de la Antártica Chilena
+region,2017,13,Región Metropolitana de Santiago,13,Región Metropolitana de Santiago
+region,2017,14,Región de Los Ríos,14,Región de Los Ríos
+region,2017,15,Región de Arica y Parinacota,15,Región de Arica y Parinacota
+region,2017,16,Región de Ñuble,16,Región de Ñuble
+region,2022,1,Región de Tarapacá,1,Región de Tarapacá
+region,2022,2,Región de Antofagasta,2,Región de Antofagasta
+region,2022,3,Región de Atacama,3,Región de Atacama
+region,2022,4,Región de Coquimbo,4,Región de Coquimbo
+region,2022,5,Región de Valparaíso,5,Región de Valparaíso
+region,2022,6,Región del Libertador Gral. Bernardo O'Higgins,6,Región del Libertador Gral. Bernardo O'Higgins
+region,2022,7,Región del Maule,7,Región del Maule
+region,2022,8,Región del Biobío,8,Región del Biobío
+region,2022,9,Región de La Araucanía,9,Región de La Araucanía
+region,2022,10,Región de Los Lagos,10,Región de Los Lagos
+region,2022,11,Región de Aysén del Gral. Carlos Ibáñez del Campo,11,Región de Aysén del Gral. Carlos Ibáñez del Campo
+region,2022,12,Región de Magallanes y de la Antártica Chilena,12,Región de Magallanes y de la Antártica Chilena
+region,2022,13,Región Metropolitana de Santiago,13,Región Metropolitana de Santiago
+region,2022,14,Región de Los Ríos,14,Región de Los Ríos
+region,2022,15,Región de Arica y Parinacota,15,Región de Arica y Parinacota
+region,2022,16,Región de Ñuble,16,Región de Ñuble
+region,2024,1,Región de Tarapacá,1,Región de Tarapacá
+region,2024,2,Región de Antofagasta,2,Región de Antofagasta
+region,2024,3,Región de Atacama,3,Región de Atacama
+region,2024,4,Región de Coquimbo,4,Región de Coquimbo
+region,2024,5,Región de Valparaíso,5,Región de Valparaíso
+region,2024,6,Región del Libertador Gral. Bernardo O'Higgins,6,Región del Libertador Gral. Bernardo O'Higgins
+region,2024,7,Región del Maule,7,Región del Maule
+region,2024,8,Región del Biobío,8,Región del Biobío
+region,2024,9,Región de La Araucanía,9,Región de La Araucanía
+region,2024,10,Región de Los Lagos,10,Región de Los Lagos
+region,2024,11,Región de Aysén del Gral. Carlos Ibáñez del Campo,11,Región de Aysén del Gral. Carlos Ibáñez del Campo
+region,2024,12,Región de Magallanes y de la Antártica Chilena,12,Región de Magallanes y de la Antártica Chilena
+region,2024,13,Región Metropolitana de Santiago,13,Región Metropolitana de Santiago
+region,2024,14,Región de Los Ríos,14,Región de Los Ríos
+region,2024,15,Región de Arica y Parinacota,15,Región de Arica y Parinacota
+region,2024,16,Región de Ñuble,16,Región de Ñuble
+education_level,2017,0,Sin educación formal,0,Sin educación formal
+education_level,2017,1,Básica incompleta,1,Básica incompleta
+education_level,2017,2,Básica completa,2,Básica completa
+education_level,2017,3,Media incompleta,3,Media incompleta
+education_level,2017,4,Media completa,4,Media completa
+education_level,2017,5,Superior incompleta,5,Superior incompleta
+education_level,2017,6,Superior completa,6,Superior completa
+education_level,2022,0,Sin educación formal,0,Sin educación formal
+education_level,2022,1,Básica incompleta,1,Básica incompleta
+education_level,2022,2,Básica completa,2,Básica completa
+education_level,2022,3,Media incompleta,3,Media incompleta
+education_level,2022,4,Media completa,4,Media completa
+education_level,2022,5,Superior incompleta,5,Superior incompleta
+education_level,2022,6,Superior completa,6,Superior completa
+education_level,2024,0,Sin educación formal,0,Sin educación formal
+education_level,2024,1,Básica incompleta,1,Básica incompleta
+education_level,2024,2,Básica completa,2,Básica completa
+education_level,2024,3,Media incompleta,3,Media incompleta
+education_level,2024,4,Media completa,4,Media completa
+education_level,2024,5,Superior incompleta,5,Superior incompleta
+education_level,2024,6,Superior completa,6,Superior completa
+labor_force_status,2017,1,Ocupados,1,Employed
+labor_force_status,2017,2,Desocupados,2,Unemployed
+labor_force_status,2017,3,Inactivos,3,Inactive
+labor_force_status,2022,1,Ocupados,1,Employed
+labor_force_status,2022,2,Desocupados,2,Unemployed
+labor_force_status,2022,3,Inactivos,3,Inactive
+labor_force_status,2024,1,Ocupados,1,Employed
+labor_force_status,2024,2,Desocupados,2,Unemployed
+labor_force_status,2024,3,Inactivos,3,Inactive
+income_poverty_status,2017,1,Pobres extremos,1,Extreme income poverty
+income_poverty_status,2017,2,Pobres no extremos,2,Non-extreme income poverty
+income_poverty_status,2017,3,No pobres,3,Outside income poverty
+income_poverty_status,2022,1,Pobreza extrema,1,Extreme income poverty
+income_poverty_status,2022,2,Pobreza no extrema,2,Non-extreme income poverty
+income_poverty_status,2022,3,Fuera de la pobreza,3,Outside income poverty
+income_poverty_status,2024,1,Pobreza extrema,1,Extreme income poverty
+income_poverty_status,2024,2,Pobreza no extrema,2,Non-extreme income poverty
+income_poverty_status,2024,3,Fuera de la pobreza,3,Outside income poverty

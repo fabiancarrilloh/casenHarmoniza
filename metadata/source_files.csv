@@ -1,0 +1,4 @@
+year,official_page_url,target_download_label,expected_data_file,local_recommended_path,avoid_download_labels
+2017,https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen-2017,Base de datos Casen 2017 STATA,casen_2017.dta,data/raw/official/casen_2017.dta,Base de comunas y provincias Casen 2017 STATA; Bases históricas variants
+2022,https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen-2022,Base de datos Casen 2022 STATA,casen_2022.dta,data/raw/official/casen_2022.dta,Base de comunas y provincias Casen 2022 STATA; Bases históricas variants
+2024,https://observatorio.ministeriodesarrollosocial.gob.cl/encuesta-casen-2024,Base de datos Casen 2024 STATA,casen_2024.dta,data/raw/official/casen_2024.dta,Base de comunas y provincias Casen 2024 STATA

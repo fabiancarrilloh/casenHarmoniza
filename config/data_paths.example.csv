@@ -1,0 +1,4 @@
+year,path,format,notes
+2017,/absolute/path/to/casen_2017.dta,dta,main base
+2022,/absolute/path/to/casen_2022.dta,dta,main base
+2024,/absolute/path/to/casen_2024.dta,dta,main base

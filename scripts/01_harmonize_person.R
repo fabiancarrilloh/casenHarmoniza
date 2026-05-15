@@ -1,0 +1,10 @@
+source("R/io.R")
+source("R/harmonize.R")
+
+check_required_packages()
+config <- load_data_paths()
+crosswalk <- load_variable_crosswalk()
+harmonized <- harmonize_all_person(config, crosswalk)
+paths <- write_harmonized_person(harmonized)
+message("Wrote harmonized person CSV: ", paths$csv)
+message("Wrote harmonized person RDS: ", paths$rds)

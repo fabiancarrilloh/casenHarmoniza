@@ -1,0 +1,51 @@
+# Raw and local data
+data/raw/*
+data/intermediate/
+data/processed/
+__MACOSX/
+*.zip
+*.dta
+*.sav
+*.sas7bdat
+*.csv.gz
+*.parquet
+*.fst
+*.rds
+*.RData
+
+# Generated reports and validation outputs
+reports/generated/
+outputs/
+*.html
+*.pdf
+
+# R / RStudio
+.Rhistory
+.RDataTmp
+.Rproj.user/
+*.Rproj
+renv/library/
+renv/staging/
+packrat/
+.lintr_cache/
+.styler/
+
+# Local environment and credentials
+.env
+.env.*
+config/data_paths.csv
+*.key
+*.pem
+credentials/
+
+# OS and editor artifacts
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+
+# Misc local artifacts
+tmp/
+temp/
+logs/

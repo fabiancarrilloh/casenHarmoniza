@@ -1,0 +1,20 @@
+variable_name,label,type,source_or_derivation
+year,Survey year,integer,Constructed from source file year
+household_id,Household identifier,string,Constructed from official `folio` and `hogar` raw identifiers
+person_id,Person identifier,string,Constructed from official person-order identifiers
+region,Region code,integer,Raw `region`
+region_name,Region name,string,Derived from `metadata/category_crosswalk.csv`
+area,Area code,integer,Raw `area` in selected consolidated/main bases
+area_label,Area label,string,Derived from `metadata/category_crosswalk.csv`
+age,Age,numeric,Raw `edad`
+sex,Sex code,integer,Raw `sexo`
+sex_label,Sex label,string,Derived from `metadata/category_crosswalk.csv`
+expansion_weight,Regional expansion weight,numeric,Raw `expr`
+survey_stratum,Survey stratum,numeric,Raw `varstrat`
+survey_cluster,Survey cluster,numeric,Raw `varunit`
+education_level,Aggregated education level,integer,Raw `educc`
+education_level_label,Aggregated education level label,string,Derived from `metadata/category_crosswalk.csv`
+labor_force_status,Labor-force status code,integer,Raw `activ`
+labor_force_status_label,Labor-force status label,string,Derived from `metadata/category_crosswalk.csv`
+income_poverty_status,Income poverty status code,integer,Raw `pobreza`
+income_poverty_status_label,Income poverty status label,string,Derived from `metadata/category_crosswalk.csv`
